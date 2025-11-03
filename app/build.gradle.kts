@@ -44,10 +44,9 @@ android {
 
 dependencies {
     // TensorFlow Lite + LiteRT dependencies
-    implementation("org.tensorflow:tensorflow-lite:2.17.0")
-
-    implementation("com.google.ai.edge.litert:litert-gpu:1.4.0")
-    implementation("com.google.ai.edge.litert:litert-support:1.4.0")
+    implementation(libs.tensorflow.lite)
+    implementation(libs.litert.support)
+    implementation(libs.litert.gpu)
 
     // ViewModel dependencies
     implementation(libs.androidx.lifecycle.viewmodel.compose)

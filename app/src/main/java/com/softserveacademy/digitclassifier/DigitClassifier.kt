@@ -17,7 +17,7 @@ class DigitClassifier(
 ) {
     private var model: Mnist = Mnist.newInstance(context)
     private var inputImageProcessor: ImageProcessor = ImageProcessor.Builder()
-        .add(ResizeOp(28, 28, ResizeOp.ResizeMethod.BILINEAR))
+        .add(ResizeOp(INPUT_HEIGHT, INPUT_WIDTH, ResizeOp.ResizeMethod.BILINEAR))
         .add(TransformToGrayscaleOp())
         .add(NormalizeOp(0.0f, 255.0f))
         .build()
@@ -61,5 +61,7 @@ class DigitClassifier(
 
     companion object {
         private const val MODEL_NAME = "mnist.tflite"
+        const val INPUT_WIDTH = 28
+        const val INPUT_HEIGHT = 28
     }
 }

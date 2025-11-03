@@ -108,8 +108,8 @@ class DrawingViewModel(
     }
 
     fun convertPathsToBitmap(paths: List<PathData>, width: Int, height: Int): Bitmap {
-        val modelInputWidth = 28
-        val modelInputHeight = 28
+        val modelInputWidth = DigitClassifier.INPUT_WIDTH
+        val modelInputHeight = DigitClassifier.INPUT_HEIGHT
 
         val bitmap = createBitmap(modelInputWidth, modelInputHeight)
 
